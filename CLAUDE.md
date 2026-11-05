@@ -16,10 +16,6 @@ Fast facts:
 - Two deploy targets: GitHub Pages (source, `git push origin/private`) + `lookar.vercel.app` (beta, `cd lookar && vercel deploy --prod --yes`).
 
 ## 🦴 This project runs on The Spine <!-- spine-protocol:v8 -->
-> 🗺️ **[`START-HERE.md`](START-HERE.md)** — the generated map of this repo: every document, what it is, and
-> where the code lives. Machine-written from each doc's own front matter, rebuilt by the commit hook, so it
-> cannot fall behind. Read it first.
-
 **webar-demo**'s truth lives in **`./spine/`** — blueprints in `spine/wiki/<category>/`, scenarios in `spine/tests/`.
 
 ⛔ **WORK IS A GOAL ON THE TASK BOARD** — use the `goal_*` tools; the rulebook is knowledge subject `task-board/spec`.
